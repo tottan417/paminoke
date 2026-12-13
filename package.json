@@ -1,0 +1,25 @@
+{
+  "name": "kagebanashi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "vite build",
+    "prestart": "npm run build",
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "test:e2e": "npm run build && node scripts/e2e.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "express": "4.21.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "vite": "6.0.11"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}

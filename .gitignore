@@ -1,0 +1,10 @@
+node_modules
+client/dist
+data
+.env
+*.log
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+playwright-report
+test-results
